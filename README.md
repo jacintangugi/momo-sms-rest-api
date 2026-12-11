@@ -1,4 +1,4 @@
-# MoMo SMS REST API — Group D
+# MoMo SMS REST API  Group D
 
 A plain-Python RESTful API (`http.server`) with XML-to-JSON parsing, HTTP Basic Authentication, and Data Structures & Algorithms (DSA) search benchmarking for MTN Mobile Money (MoMo) SMS transaction records.
 

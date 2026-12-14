@@ -3,7 +3,7 @@
 A plain-Python RESTful API (`http.server`) with XML-to-JSON parsing, HTTP Basic Authentication, and Data Structures & Algorithms (DSA) search benchmarking for MTN Mobile Money (MoMo) SMS transaction records.
 
 - **GitHub Repository:** [jacintangugi/momo-sms-rest-api](https://github.com/jacintangugi/momo-sms-rest-api.git)
-- **Team Participation Sheet:** [Group D Participation & Meeting Log](#) *(Replace `#` with your Google Sheet link)*
+- **Team Participation Sheet:** [Group D Participation & Meeting Log](https://docs.google.com/spreadsheets/d/1aBY-V-Njd413AxNOZ_egVPxguvHruYdgbBPhg_IXs2U/edit?gid=0#gid=0) 
 
 ---
 
